@@ -165,7 +165,7 @@ Verbatim source row — do not edit this block; it is the research record.
 {json.dumps(rec, indent=2, ensure_ascii=False)}
 ```
 
-Source file: byte-exact import under `imports/raw/` (see `imports/SOURCE_MANIFEST_PUBLIC.json` for sanitized provenance).
+Source file: byte-exact import under imports/raw/ (see imports/SOURCE_MANIFEST_PUBLIC.json for sanitized provenance).
 Import: `scripts/import_assets.py` (idempotent; a human edit makes this note immune to regeneration).
 
 Related: [[MOC-asset-library]] · working: [[G-asset-verification-workflow]]

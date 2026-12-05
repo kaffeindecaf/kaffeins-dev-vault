@@ -3,12 +3,16 @@ id: N-ISSUES
 type: report
 title: ISSUES — blockers, uncertainties and open work
 status: draft
-updated: 2026-11-02
+updated: 2026-12-05
 tags: [issues, blockers]
 source_urls: []
 ---
 
 # ISSUES
+
+## 2026-12-05 — Creator Store model review
+
+- Check access and licensing and inspect the eight models in [[MOC-new-creator-store-candidates]] in Studio. The clicking simulator kit reports one script despite its listing title.
 
 ## 2026-11-02 — Practical snippets need Studio verification
 

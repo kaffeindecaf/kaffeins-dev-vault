@@ -1,18 +1,18 @@
 ---
 id: N-README
 type: guide
-title: Kaffeins Dev Vault — v1.2.0
+title: Kaffeins Dev Vault — v1.2.1
 status: draft
 updated: 2026-11-02
 tags: [readme, setup, roblox, knowledge-base, v1]
 source_urls: []
 ---
 
-# Kaffeins Dev Vault · v1.2.0
+# Kaffeins Dev Vault · v1.2.1
 
 A searchable Roblox development vault with reusable Luau systems, engineering references, UI patterns, game design notes and an asset research catalogue. Browse it in Obsidian, any Markdown editor, or GitHub. Python adds local search and validation; no Obsidian plugin or Python package is required.
 
-**New in v1.2.0:** onboarding examples, copyable project context templates, four learning paths, a fictional design-only vertical slice, a source freshness queue and a repeatable release privacy audit. Start with the [backend catalog](<11 - Templates and Schemas/Templates/T-backend-systems-catalog.md>), [project onboarding](SOUL.md), or [v1.2.0 release notes](RELEASE-v1.2.0.md).
+**New in v1.2.1:** eight Creator Store model candidates with listing sources, creator names, and reported script counts. See the [release notes](RELEASE-v1.2.1.md).
 
 ## Get started
 
@@ -104,7 +104,7 @@ python scripts/gamedev_kb.py index
 python -m unittest discover -s tests -v
 ```
 
-Release identity is `VERSION` plus `config/vault.json:release_version`; note schema versioning is separate. See [STATUS](STATUS.md) for current counts, [RELEASE_CHECKLIST](RELEASE_CHECKLIST.md) for publication checks, and [RELEASE-v1.2.0](RELEASE-v1.2.0.md) for this release.
+Release identity is `VERSION` plus `config/vault.json:release_version`; note schema versioning is separate. See [STATUS](STATUS.md) for current counts, [RELEASE_CHECKLIST](RELEASE_CHECKLIST.md) for publication checks, and [RELEASE-v1.2.1](RELEASE-v1.2.1.md) for this release.
 
 ## License and attribution
 

@@ -3,12 +3,16 @@ id: N-CHANGELOG
 type: changelog
 title: CHANGELOG
 status: draft
-updated: 2026-11-02
+updated: 2026-12-05
 tags: [changelog]
 source_urls: []
 ---
 
 # CHANGELOG
+
+## v1.2.1 — 2026-12-05 — Creator Store candidates
+
+- Added eight model notes with listing links, creator names and reported script counts to [[MOC-new-creator-store-candidates]].
 
 ## v1.1.0 — 2026-11-02 — Project onboarding and distribution cleanup
 

@@ -3,7 +3,7 @@ id: MOC-asset-library
 type: moc
 title: Asset Library — map of content
 status: reviewed
-updated: 2026-11-01
+updated: 2026-12-05
 tags: [assets, moc]
 source_urls: []
 verification: reference_only
@@ -84,8 +84,7 @@ research collection. This is a **lookup**, not a permissioned asset source.
 
 ## Additional Creator Store candidates
 
-The following three manually researched records were found after the raw import. They are not included in the 206-row imported totals above:
-- [[MOC-new-creator-store-candidates]] — three additional candidate notes, all untested.
+[[MOC-new-creator-store-candidates]] catalogs 11 supplemental candidates, including eight models added on 2026-12-05. The totals above cover the original import.
 
 ## Working with these records
 

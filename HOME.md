@@ -8,9 +8,9 @@ tags: [home, dashboard]
 source_urls: []
 ---
 
-# 🏠 Kaffeins Dev Vault · v1.2.0
+# 🏠 Kaffeins Dev Vault · v1.2.1
 
-**Kaffeins Dev Vault · v1.2.0:** [[RELEASE-v1.2.0]] · New here? [[SOUL]] and [[ONBOARDING_EXAMPLES]] · [[LEARNING_PATHS]]
+**Kaffeins Dev Vault · v1.2.1:** [[RELEASE-v1.2.1]] · New here? [[SOUL]] and [[ONBOARDING_EXAMPLES]] · [[LEARNING_PATHS]]
 
 **Backend systems:** [[T-backend-systems-catalog]] links all ten systems and their Luau modules.
 Release notes: [[RELEASE-v1.0.0]]. Executed scope: [[BACKEND_SYSTEMS_TEST_REPORT]].
